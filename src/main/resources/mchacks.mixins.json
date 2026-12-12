@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "de.etzm.hacks.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"BlockMixin",
+		"LightmapMixin",
+		"MinecraftMixin",
+		"SectionCompilerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
